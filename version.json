@@ -1,0 +1,18 @@
+{
+  "name": "jjspoof",
+  "module": "净界进程伪装",
+  "latest": "v0.2.2-test",
+  "updated": "2026-12-26",
+  "packages": [
+    {
+      "version": "v0.2.2-test",
+      "variant": "closed-noui",
+      "description": "进程伪装模块，闭源版，已去除独立 WebUI 入口，配置由环境控制代管",
+      "filename": "jjspoof-v0.2.2-test-closed-noui.zip",
+      "size": 196898,
+      "sha256": "47a2c515f818c733d557cae11ca491b90ff5169433c2dd927ab5e852672c12b8",
+      "download_url": "jjspoof-v0.2.2-test-closed-noui.zip",
+      "min_env": "jingjie_env v1.1.8"
+    }
+  ]
+}
