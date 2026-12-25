@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0b0f">
+  <meta name="description" content="净界进程伪装（jjspoof）模块官方分发站，提供最新安装包下载与版本校验。">
+  <title>净界模块分发 · jjspoof</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true">净</span>
+        <span>
+          <strong>净界模块分发</strong>
+          <small>JJSPOOF DISTRIBUTION</small>
+        </span>
+      </a>
+
+      <button class="menu-button" id="menuButton" aria-label="打开导航" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#download">下载</a>
+        <a href="#about">说明</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">JJSPOOF MODULE</p>
+          <h1>净界进程伪装，<br>一键分发，随装随用。</h1>
+          <p class="lead">本页面托管 jjspoof 模块的最新安装包。配合环境控制（jingjie_env）的联网拉取功能，刷入环境控制时可自动从本站下载并刷入进程伪装，无需手动操作。</p>
+          <div class="actions">
+            <a class="button primary" href="#download">前往下载</a>
+            <a class="button ghost" href="#about">了解用法</a>
+          </div>
+        </div>
+
+        <aside class="status-card" aria-label="站点状态">
+          <div class="status-head">
+            <span class="status-dot"></span>
+            <span>分发站 · 静态托管</span>
+          </div>
+          <dl>
+            <div><dt>当前版本</dt><dd id="latestVersion">v0.2.2-test</dd></div>
+            <div><dt>安装包</dt><dd id="latestFile">下载中</dd></div>
+            <div><dt>校验</dt><dd>SHA256</dd></div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="section" id="download">
+        <div class="section-title">
+          <span class="dot"></span>
+          <h2>下载</h2>
+          <span class="tag">DOWNLOAD</span>
+        </div>
+        <div class="grid" id="downloadGrid">
+          <article class="card">
+            <span class="card-label">01</span>
+            <h3>jjspoof 闭源版</h3>
+            <p>进程伪装模块，已去除独立 WebUI 入口，配置由环境控制代管。</p>
+            <a class="text-link" href="jjspoof-v0.2.2-test-closed-noui.zip">下载 zip →</a>
+          </article>
+        </div>
+        <p class="muted" id="versionNote" style="margin-top:12px">正在读取版本清单……</p>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-title">
+          <span class="dot blue"></span>
+          <h2>说明</h2>
+          <span class="tag">HOW IT WORKS</span>
+        </div>
+        <div class="panel">
+          <p><strong>刷入方式：</strong>环境控制（jingjie_env）的 <code>spoof install</code> 命令会从本站的 <code>version.json</code> 读取版本与校验信息，下载对应安装包后由环境控制自行解包，覆盖到 <code>/data/adb/modules/jjspoof/</code>，并触发重启加载。</p>
+          <p class="muted">此流程绕开安装包自带的 update-binary，兼容 SukiSU Nova / KernelSU 系，无需 Magisk 路径。</p>
+          <p><strong>模板：</strong>机型模板不打包进模块，首次使用由 <code>jjspoof template fetch</code> 联网从模板仓库拉取。</p>
+          <p class="muted">下载后可用 <code>sha256sum -c</code> 校验安装包完整性，确保未被损坏或篡改。</p>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="section-title">
+          <span class="dot amber"></span>
+          <h2>联系</h2>
+          <span class="tag">CONTACT</span>
+        </div>
+        <div class="panel contact-panel">
+          <p>模块问题与反馈，可提交至 GitHub 仓库。</p>
+          <a class="button primary" href="https://github.com/xiaoming952" target="_blank" rel="noopener">访问 GitHub →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 净界模块分发</span>
+      <span>静态托管 · 可自由部署</span>
+    </footer>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
